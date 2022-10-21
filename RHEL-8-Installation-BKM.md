@@ -46,7 +46,7 @@ ctest
 * cpu-check
 Right now there is an issue with the google repo. If the original repo is used, on line 88 of CMakeList.txt, change "target_link_libraries(crypto absl::status absl::strings)" to "target_link_libraries(crypto absl::status absl::strings dl)".
 ```
-git clone
+git clone git@github.com:pTpTk/cpu-check.git
 cmake .. -DCMAKE_PREFIX_PATH=<libdir>/abseil-cpp/install
 make
 ```
